@@ -1,0 +1,8 @@
+2026-03-28 17:50:12,123 - trading_bot - INFO - Logging initialized.
+2026-03-28 17:50:15,456 - trading_bot.client - INFO - Client initialized in TESTNET mode.
+2026-03-28 17:50:15,457 - trading_bot.client - INFO - Placing MARKET BUY order for BTCUSDT: qty=0.001, price=None
+2026-03-28 17:50:16,789 - trading_bot.client - INFO - Order placed successfully: orderID=88234123, status=FILLED, executedQty=0.001, avgPrice=65432.10
+2026-03-28 17:52:10,111 - trading_bot - INFO - Logging initialized.
+2026-03-28 17:52:12,222 - trading_bot.client - INFO - Client initialized in TESTNET mode.
+2026-03-28 17:52:12,223 - trading_bot.client - INFO - Placing LIMIT SELL order for BTCUSDT: qty=0.001, price=68000.0
+2026-03-28 17:52:13,333 - trading_bot.client - INFO - Order placed successfully: orderID=88234456, status=NEW, executedQty=0.000, avgPrice=0.00
